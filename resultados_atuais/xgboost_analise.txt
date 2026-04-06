@@ -1,0 +1,129 @@
+Análise e Previsão com XGBoost para Lotofácil:
+
+
+--- Processando Dezena 01 ---
+Dezena 01: Modelo XGBoost treinado. LogLoss no teste: 0.8015, Acurácia no teste: 0.5853
+Dezena 01: Probabilidade prevista para o próximo sorteio: 0.6666
+
+--- Processando Dezena 02 ---
+Dezena 02: Modelo XGBoost treinado. LogLoss no teste: 0.9805, Acurácia no teste: 0.5928
+Dezena 02: Probabilidade prevista para o próximo sorteio: 0.7941
+
+--- Processando Dezena 03 ---
+Dezena 03: Modelo XGBoost treinado. LogLoss no teste: 0.9511, Acurácia no teste: 0.5494
+Dezena 03: Probabilidade prevista para o próximo sorteio: 0.2964
+
+--- Processando Dezena 04 ---
+Dezena 04: Modelo XGBoost treinado. LogLoss no teste: 0.9216, Acurácia no teste: 0.5165
+Dezena 04: Probabilidade prevista para o próximo sorteio: 0.7579
+
+--- Processando Dezena 05 ---
+Dezena 05: Modelo XGBoost treinado. LogLoss no teste: 1.0461, Acurácia no teste: 0.5060
+Dezena 05: Probabilidade prevista para o próximo sorteio: 0.8404
+
+--- Processando Dezena 06 ---
+Dezena 06: Modelo XGBoost treinado. LogLoss no teste: 0.9339, Acurácia no teste: 0.4596
+Dezena 06: Probabilidade prevista para o próximo sorteio: 0.5247
+
+--- Processando Dezena 07 ---
+Dezena 07: Modelo XGBoost treinado. LogLoss no teste: 1.2882, Acurácia no teste: 0.4356
+Dezena 07: Probabilidade prevista para o próximo sorteio: 0.8612
+
+--- Processando Dezena 08 ---
+Dezena 08: Modelo XGBoost treinado. LogLoss no teste: 1.0317, Acurácia no teste: 0.5150
+Dezena 08: Probabilidade prevista para o próximo sorteio: 0.0627
+
+--- Processando Dezena 09 ---
+Dezena 09: Modelo XGBoost treinado. LogLoss no teste: 0.9189, Acurácia no teste: 0.4985
+Dezena 09: Probabilidade prevista para o próximo sorteio: 0.2131
+
+--- Processando Dezena 10 ---
+Dezena 10: Modelo XGBoost treinado. LogLoss no teste: 1.0469, Acurácia no teste: 0.4596
+Dezena 10: Probabilidade prevista para o próximo sorteio: 0.7156
+
+--- Processando Dezena 11 ---
+Dezena 11: Modelo XGBoost treinado. LogLoss no teste: 0.9991, Acurácia no teste: 0.5659
+Dezena 11: Probabilidade prevista para o próximo sorteio: 0.9244
+
+--- Processando Dezena 12 ---
+Dezena 12: Modelo XGBoost treinado. LogLoss no teste: 0.8097, Acurácia no teste: 0.5434
+Dezena 12: Probabilidade prevista para o próximo sorteio: 0.2490
+
+--- Processando Dezena 13 ---
+Dezena 13: Modelo XGBoost treinado. LogLoss no teste: 0.8632, Acurácia no teste: 0.5314
+Dezena 13: Probabilidade prevista para o próximo sorteio: 0.0914
+
+--- Processando Dezena 14 ---
+Dezena 14: Modelo XGBoost treinado. LogLoss no teste: 1.0610, Acurácia no teste: 0.5060
+Dezena 14: Probabilidade prevista para o próximo sorteio: 0.6530
+
+--- Processando Dezena 15 ---
+Dezena 15: Modelo XGBoost treinado. LogLoss no teste: 0.9071, Acurácia no teste: 0.5659
+Dezena 15: Probabilidade prevista para o próximo sorteio: 0.4910
+
+--- Processando Dezena 16 ---
+Dezena 16: Modelo XGBoost treinado. LogLoss no teste: 0.9686, Acurácia no teste: 0.5060
+Dezena 16: Probabilidade prevista para o próximo sorteio: 0.0770
+
+--- Processando Dezena 17 ---
+Dezena 17: Modelo XGBoost treinado. LogLoss no teste: 0.9223, Acurácia no teste: 0.5060
+Dezena 17: Probabilidade prevista para o próximo sorteio: 0.1483
+
+--- Processando Dezena 18 ---
+Dezena 18: Modelo XGBoost treinado. LogLoss no teste: 0.9179, Acurácia no teste: 0.5434
+Dezena 18: Probabilidade prevista para o próximo sorteio: 0.8673
+
+--- Processando Dezena 19 ---
+Dezena 19: Modelo XGBoost treinado. LogLoss no teste: 0.8949, Acurácia no teste: 0.5389
+Dezena 19: Probabilidade prevista para o próximo sorteio: 0.1680
+
+--- Processando Dezena 20 ---
+Dezena 20: Modelo XGBoost treinado. LogLoss no teste: 1.0761, Acurácia no teste: 0.4820
+Dezena 20: Probabilidade prevista para o próximo sorteio: 0.1746
+
+--- Processando Dezena 21 ---
+Dezena 21: Modelo XGBoost treinado. LogLoss no teste: 0.7415, Acurácia no teste: 0.5674
+Dezena 21: Probabilidade prevista para o próximo sorteio: 0.8322
+
+--- Processando Dezena 22 ---
+Dezena 22: Modelo XGBoost treinado. LogLoss no teste: 0.9161, Acurácia no teste: 0.5374
+Dezena 22: Probabilidade prevista para o próximo sorteio: 0.9723
+
+--- Processando Dezena 23 ---
+Dezena 23: Modelo XGBoost treinado. LogLoss no teste: 1.0013, Acurácia no teste: 0.4850
+Dezena 23: Probabilidade prevista para o próximo sorteio: 0.1777
+
+--- Processando Dezena 24 ---
+Dezena 24: Modelo XGBoost treinado. LogLoss no teste: 0.9674, Acurácia no teste: 0.5195
+Dezena 24: Probabilidade prevista para o próximo sorteio: 0.9732
+
+--- Processando Dezena 25 ---
+Dezena 25: Modelo XGBoost treinado. LogLoss no teste: 0.7612, Acurácia no teste: 0.6033
+Dezena 25: Probabilidade prevista para o próximo sorteio: 0.8828
+
+--- Previsões de Probabilidade para o Próximo Sorteio ---
+Dezena 24: 0.9732
+Dezena 22: 0.9723
+Dezena 11: 0.9244
+Dezena 25: 0.8828
+Dezena 18: 0.8673
+Dezena 07: 0.8612
+Dezena 05: 0.8404
+Dezena 21: 0.8322
+Dezena 02: 0.7941
+Dezena 04: 0.7579
+Dezena 10: 0.7156
+Dezena 01: 0.6666
+Dezena 14: 0.6530
+Dezena 06: 0.5247
+Dezena 15: 0.4910
+Dezena 03: 0.2964
+Dezena 12: 0.2490
+Dezena 09: 0.2131
+Dezena 23: 0.1777
+Dezena 20: 0.1746
+Dezena 19: 0.1680
+Dezena 17: 0.1483
+Dezena 13: 0.0914
+Dezena 16: 0.0770
+Dezena 08: 0.0627

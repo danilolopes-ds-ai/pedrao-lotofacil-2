@@ -1,0 +1,29 @@
+Modelagem de Tendências com ARIMA para cada Dezena da Lotofácil:
+
+Nota: A aplicação de ARIMA a dados de loteria, que são inerentemente aleatórios, pode não produzir previsões confiáveis. Os resultados abaixo demonstram a aplicação técnica do modelo.
+
+Dezena 01: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.6148 (Interpretar como propensão, não probabilidade direta).
+Dezena 02: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.5951 (Interpretar como propensão, não probabilidade direta).
+Dezena 03: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.5964 (Interpretar como propensão, não probabilidade direta).
+Dezena 04: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.5967 (Interpretar como propensão, não probabilidade direta).
+Dezena 05: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.5959 (Interpretar como propensão, não probabilidade direta).
+Dezena 06: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.5793 (Interpretar como propensão, não probabilidade direta).
+Dezena 07: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.6106 (Interpretar como propensão, não probabilidade direta).
+Dezena 08: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.5974 (Interpretar como propensão, não probabilidade direta).
+Dezena 09: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.5935 (Interpretar como propensão, não probabilidade direta).
+Dezena 10: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.6323 (Interpretar como propensão, não probabilidade direta).
+Dezena 11: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.6182 (Interpretar como propensão, não probabilidade direta).
+Dezena 12: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.5992 (Interpretar como propensão, não probabilidade direta).
+Dezena 13: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.6046 (Interpretar como propensão, não probabilidade direta).
+Dezena 14: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.6109 (Interpretar como propensão, não probabilidade direta).
+Dezena 15: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.5912 (Interpretar como propensão, não probabilidade direta).
+Dezena 16: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.5748 (Interpretar como propensão, não probabilidade direta).
+Dezena 17: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.5809 (Interpretar como propensão, não probabilidade direta).
+Dezena 18: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.6033 (Interpretar como propensão, não probabilidade direta).
+Dezena 19: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.5935 (Interpretar como propensão, não probabilidade direta).
+Dezena 20: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.6344 (Interpretar como propensão, não probabilidade direta).
+Dezena 21: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.5797 (Interpretar como propensão, não probabilidade direta).
+Dezena 22: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.5868 (Interpretar como propensão, não probabilidade direta).
+Dezena 23: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.5630 (Interpretar como propensão, não probabilidade direta).
+Dezena 24: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.6135 (Interpretar como propensão, não probabilidade direta).
+Dezena 25: Modelo ARIMA(1,1,1) ajustado. Previsão para o próximo concurso: 0.6391 (Interpretar como propensão, não probabilidade direta).

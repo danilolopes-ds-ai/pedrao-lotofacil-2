@@ -1,0 +1,29 @@
+Lista de 10 Jogos Recomendados Adaptativos com 15 Números Cada:
+-----------------------------------------------------
+Nota: Esta lista combina 5 jogos da solução original (XGBoost) e 5 jogos da abordagem híbrida.
+O sistema se adapta automaticamente com base no desempenho de cada abordagem.
+A Lotofácil é um jogo de azar e não há garantias de ganho.
+
+Pesos adaptativos atuais:
+- XGBoost: 0.40
+- Repetição: 0.40
+- Atraso: 0.20
+
+Desempenho da abordagem XGBoost:
+- Jogos avaliados: 5
+- Média de acertos: 8.60
+- Prêmios acumulados: R$ 0.00
+- Retorno sobre investimento: 0.00x
+
+Lista de jogos recomendados:
+-----------------------------------------------------
+Jogo 01 (Principal) [XGBOOST]: [2, 3, 5, 7, 10, 11, 12, 13, 15, 16, 17, 18, 19, 21, 24]
+Jogo 02 [XGBOOST]: [2, 3, 5, 7, 8, 10, 11, 13, 15, 17, 18, 19, 20, 22, 24]
+Jogo 03 [XGBOOST]: [2, 3, 4, 5, 7, 10, 11, 12, 13, 15, 16, 17, 18, 21, 24]
+Jogo 04 [XGBOOST]: [1, 2, 3, 5, 7, 10, 11, 12, 13, 15, 17, 18, 19, 22, 24]
+Jogo 05 [XGBOOST]: [2, 3, 4, 7, 10, 11, 12, 13, 15, 16, 17, 18, 19, 21, 24]
+Jogo 06 (Principal) [HIBRIDO]: [2, 3, 5, 6, 8, 11, 12, 14, 15, 16, 17, 19, 21, 22, 25] - 7 pares, 8 ímpares, 9 repetições do último concurso
+Jogo 07 [HIBRIDO]: [2, 3, 4, 5, 8, 11, 12, 14, 15, 16, 17, 18, 19, 21, 25] - 7 pares, 8 ímpares, 7 repetições do último concurso
+Jogo 08 [HIBRIDO]: [2, 3, 4, 5, 6, 11, 12, 14, 15, 16, 17, 19, 21, 22, 25] - 7 pares, 8 ímpares, 10 repetições do último concurso
+Jogo 09 [HIBRIDO]: [2, 3, 4, 5, 8, 11, 12, 15, 16, 17, 18, 19, 21, 24, 25] - 7 pares, 8 ímpares, 8 repetições do último concurso
+Jogo 10 [HIBRIDO]: [2, 3, 5, 8, 11, 12, 14, 15, 16, 17, 18, 19, 21, 24, 25] - 7 pares, 8 ímpares, 9 repetições do último concurso

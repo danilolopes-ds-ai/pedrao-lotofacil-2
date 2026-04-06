@@ -1,0 +1,47 @@
+--- Simulação de Monte Carlo ---
+Simulação de Monte Carlo (10000 sorteios simulados) para o jogo [1, 2, 4, 5, 6, 7, 10, 11, 14, 15, 18, 21, 22, 24, 25]:
+- Probabilidade de acertar 5 pontos: 0.0600% (6 vezes)
+- Probabilidade de acertar 6 pontos: 1.4600% (146 vezes)
+- Probabilidade de acertar 7 pontos: 9.0500% (905 vezes)
+- Probabilidade de acertar 8 pontos: 23.3000% (2330 vezes)
+- Probabilidade de acertar 9 pontos: 32.4200% (3242 vezes)
+- Probabilidade de acertar 10 pontos: 22.9000% (2290 vezes)
+- Probabilidade de acertar 11 pontos: 9.1100% (911 vezes)
+- Probabilidade de acertar 12 pontos: 1.5500% (155 vezes)
+- Probabilidade de acertar 13 pontos: 0.1500% (15 vezes)
+
+
+--- Teste de Aleatoriedade (Chi-Quadrado) ---
+Teste de Aleatoriedade (Chi-Quadrado) para Frequência das Dezenas:
+Total de sorteios analisados: 3387
+Frequência esperada por dezena (se uniforme): 2032.20
+Dezena | Observado | Esperado
+01     | 2044      | 2032.20
+02     | 2029      | 2032.20
+03     | 2044      | 2032.20
+04     | 2042      | 2032.20
+05     | 2037      | 2032.20
+06     | 1980      | 2032.20
+07     | 1993      | 2032.20
+08     | 1971      | 2032.20
+09     | 2027      | 2032.20
+10     | 2119      | 2032.20
+11     | 2084      | 2032.20
+12     | 2032      | 2032.20
+13     | 2062      | 2032.20
+14     | 2060      | 2032.20
+15     | 2012      | 2032.20
+16     | 1934      | 2032.20
+17     | 1989      | 2032.20
+18     | 2023      | 2032.20
+19     | 2017      | 2032.20
+20     | 2126      | 2032.20
+21     | 2009      | 2032.20
+22     | 2027      | 2032.20
+23     | 1980      | 2032.20
+24     | 2061      | 2032.20
+25     | 2103      | 2032.20
+
+Estatística Chi-Quadrado: 24.8420
+P-valor: 0.4144
+Conclusão (alpha=0.05): Não se rejeita a hipótese nula. Não há evidência estatística suficiente para dizer que as frequências observadas diferem significativamente das esperadas (os sorteios são consistentes com aleatoriedade em termos de frequência de dezenas).

@@ -1,0 +1,15 @@
+Lista de 10 Jogos Recomendados Híbridos com 15 Números Cada:
+-----------------------------------------------------
+Nota: Estes jogos são sugestões baseadas em uma abordagem híbrida que combina análise de curto prazo (DeepSeek) e longo prazo (XGBoost).
+A Lotofácil é um jogo de azar e não há garantias de ganho.
+
+Jogo 01 (Principal): [2, 3, 4, 5, 8, 11, 12, 15, 16, 17, 18, 19, 21, 22, 25] - 7 pares, 8 ímpares, 9 repetições do último concurso
+Jogo 02: [2, 3, 4, 5, 6, 11, 12, 14, 15, 17, 18, 19, 21, 22, 25] - 7 pares, 8 ímpares, 10 repetições do último concurso
+Jogo 03: [2, 3, 4, 5, 11, 12, 14, 15, 16, 17, 18, 19, 21, 22, 25] - 7 pares, 8 ímpares, 9 repetições do último concurso
+Jogo 04: [2, 3, 5, 6, 8, 11, 12, 14, 15, 16, 17, 18, 19, 21, 25] - 7 pares, 8 ímpares, 8 repetições do último concurso
+Jogo 05: [2, 3, 5, 8, 11, 12, 14, 15, 16, 17, 18, 19, 21, 24, 25] - 7 pares, 8 ímpares, 7 repetições do último concurso
+Jogo 06: [2, 3, 4, 5, 8, 11, 12, 15, 16, 17, 18, 19, 21, 22, 25] - 7 pares, 8 ímpares, 8 repetições do último concurso
+Jogo 07: [2, 3, 4, 5, 8, 11, 12, 14, 15, 16, 17, 18, 19, 21, 25] - 7 pares, 8 ímpares, 9 repetições do último concurso
+Jogo 08: [2, 3, 4, 5, 6, 11, 12, 15, 16, 17, 18, 19, 21, 22, 25] - 7 pares, 8 ímpares, 7 repetições do último concurso
+Jogo 09: [2, 3, 5, 6, 8, 11, 12, 15, 16, 17, 18, 19, 21, 24, 25] - 7 pares, 8 ímpares, 8 repetições do último concurso
+Jogo 10: [2, 3, 4, 5, 8, 11, 12, 15, 16, 17, 18, 19, 21, 22, 25] - 7 pares, 8 ímpares, 9 repetições do último concurso

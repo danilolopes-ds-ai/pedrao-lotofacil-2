@@ -1,0 +1,31 @@
+Análise de Números Quentes e Frios da Lotofácil:
+
+Números Quentes (presentes nos últimos 5 sorteios):
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25
+
+Números Frios (atraso em número de concursos):
+Número 07: está atrasado há 2 concurso(s)
+Número 18: está atrasado há 2 concurso(s)
+Número 24: está atrasado há 2 concurso(s)
+Número 02: está atrasado há 1 concurso(s)
+Número 05: está atrasado há 1 concurso(s)
+Número 11: está atrasado há 1 concurso(s)
+Número 16: está atrasado há 1 concurso(s)
+Número 19: está atrasado há 1 concurso(s)
+Número 20: está atrasado há 1 concurso(s)
+Número 21: está atrasado há 1 concurso(s)
+Número 01: está atrasado há 0 concurso(s)
+Número 03: está atrasado há 0 concurso(s)
+Número 04: está atrasado há 0 concurso(s)
+Número 06: está atrasado há 0 concurso(s)
+Número 08: está atrasado há 0 concurso(s)
+Número 09: está atrasado há 0 concurso(s)
+Número 10: está atrasado há 0 concurso(s)
+Número 12: está atrasado há 0 concurso(s)
+Número 13: está atrasado há 0 concurso(s)
+Número 14: está atrasado há 0 concurso(s)
+Número 15: está atrasado há 0 concurso(s)
+Número 17: está atrasado há 0 concurso(s)
+Número 22: está atrasado há 0 concurso(s)
+Número 23: está atrasado há 0 concurso(s)
+Número 25: está atrasado há 0 concurso(s)

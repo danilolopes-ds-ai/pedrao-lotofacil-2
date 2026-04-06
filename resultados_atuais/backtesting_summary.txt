@@ -1,0 +1,41 @@
+Resumo da Validação do Modelo XGBoost com Backtesting:
+
+--------------------------------------------------------
+
+O backtesting foi realizado utilizando os últimos 20% dos dados históricos como conjunto de teste para cada um dos 25 modelos (um para cada dezena). As métricas de LogLoss e Acurácia foram calculadas para cada modelo nesse conjunto de teste.
+
+- Dezena 01: LogLoss = 0.8015, Acurácia = 0.5853
+- Dezena 02: LogLoss = 0.9805, Acurácia = 0.5928
+- Dezena 03: LogLoss = 0.9511, Acurácia = 0.5494
+- Dezena 04: LogLoss = 0.9216, Acurácia = 0.5165
+- Dezena 05: LogLoss = 1.0461, Acurácia = 0.5060
+- Dezena 06: LogLoss = 0.9339, Acurácia = 0.4596
+- Dezena 07: LogLoss = 1.2882, Acurácia = 0.4356
+- Dezena 08: LogLoss = 1.0317, Acurácia = 0.5150
+- Dezena 09: LogLoss = 0.9189, Acurácia = 0.4985
+- Dezena 10: LogLoss = 1.0469, Acurácia = 0.4596
+- Dezena 11: LogLoss = 0.9991, Acurácia = 0.5659
+- Dezena 12: LogLoss = 0.8097, Acurácia = 0.5434
+- Dezena 13: LogLoss = 0.8632, Acurácia = 0.5314
+- Dezena 14: LogLoss = 1.0610, Acurácia = 0.5060
+- Dezena 15: LogLoss = 0.9071, Acurácia = 0.5659
+- Dezena 16: LogLoss = 0.9686, Acurácia = 0.5060
+- Dezena 17: LogLoss = 0.9223, Acurácia = 0.5060
+- Dezena 18: LogLoss = 0.9179, Acurácia = 0.5434
+- Dezena 19: LogLoss = 0.8949, Acurácia = 0.5389
+- Dezena 20: LogLoss = 1.0761, Acurácia = 0.4820
+- Dezena 21: LogLoss = 0.7415, Acurácia = 0.5674
+- Dezena 22: LogLoss = 0.9161, Acurácia = 0.5374
+- Dezena 23: LogLoss = 1.0013, Acurácia = 0.4850
+- Dezena 24: LogLoss = 0.9674, Acurácia = 0.5195
+- Dezena 25: LogLoss = 0.7612, Acurácia = 0.6033
+
+Resumo Geral das Métricas de Validação (Backtesting):
+- LogLoss Médio: 0.9491
+- Acurácia Média: 0.5248
+- Acurácia Mínima: 0.4356
+- Acurácia Máxima: 0.6033
+
+Considerações sobre a Validação:
+A acurácia, especialmente em problemas com classes desbalanceadas (um número ser sorteado ou não), pode não ser a métrica ideal isoladamente. O LogLoss fornece uma medida da incerteza das previsões.
+É crucial lembrar que a natureza dos jogos de loteria é predominantemente aleatória. Modelos preditivos, mesmo com backtesting, têm limitações significativas e não garantem acertos futuros. Os resultados devem ser interpretados com cautela.
